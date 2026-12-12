@@ -1,4 +1,4 @@
-import{j as jsxRuntimeExports,r as reactExports,d as axios,g as getDefaultExportFromCjs,R as React,u as useNavigate}from"./index-DBTdRzTo.js";const BackArrowWeatherApp="/my-new-Website/assets/BackArrowWeatherApp-B8aaeFFK.svg";function WeatherHeaderSmallCards(e){return jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment,{children:jsxRuntimeExports.jsxs("div",{className:`h-30 w-40 rounded-2xl p-2 bg-black/20 text-white \r
+import{j as jsxRuntimeExports,r as reactExports,d as axios,g as getDefaultExportFromCjs,R as React,u as useNavigate}from"./index-CsEu9xBc.js";const BackArrowWeatherApp="/my-new-Website/assets/BackArrowWeatherApp-B8aaeFFK.svg";function WeatherHeaderSmallCards(e){return jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment,{children:jsxRuntimeExports.jsxs("div",{className:`h-30 w-40 rounded-2xl p-2 bg-black/20 text-white \r
         max-xl:h-25 max-xl:space-y-1.5\r
       max-lg:h-22 max-lg:p-1\r
       max-md:p-1 max-md:h-19\r
